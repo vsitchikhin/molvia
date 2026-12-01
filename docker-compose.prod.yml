@@ -366,7 +366,7 @@ services:
     # port. The tunnel is managed locally (В-6 «а»): what it passes is `tunnel.yml` below, never
     # Cloudflare's dashboard (deploy/README.md, «Metrics»). An upstream image of an exact tag, which
     # Dependabot moves.
-    image: cloudflare/cloudflared:2026.11.0
+    image: cloudflare/cloudflared:2026.11.2
     restart: unless-stopped
     # The image's entrypoint is `cloudflared --no-autoupdate`: the version is this file's.
     command: ['tunnel', '--config', '/etc/cloudflared/config.yml', 'run']
